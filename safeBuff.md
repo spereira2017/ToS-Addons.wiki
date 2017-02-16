@@ -7,4 +7,4 @@ Example: /safebuff blessing 1500
 
 ## Preview
 
-[Screenshot](http://imgur.com/o6ZfSGb){:target="_blank"}
+[Screenshot](http://imgur.com/o6ZfSGb)
