@@ -7,4 +7,4 @@ Example: /safebuff blessing 1500
 
 ## Preview
 
-![SafeBuff Addon](http://imgur.com/o6ZfSGb)
+http://imgur.com/o6ZfSGb
